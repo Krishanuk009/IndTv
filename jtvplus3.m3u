@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 29/11/2026, 22:43:52
+# Generated: 30/11/2026, 04:52:58
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8798,18 +8798,18 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.4859768892570959" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG] - ACC Men's Asia Cup Rising Stars 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796015234~acl=/*~id=76400428740168075276071989308397~hmac=3b5138409b33a505964bc04ed94f71d29d1e4fb464c132c7aba1c0a024beead1
+#EXTINF:-1 tvg-id="ev-0.7945768878308848" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",2nd Test - Day 4 - 30 Nov 2026 [ENG] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796037063~acl=/*~id=39949744425089170425858585953937~hmac=9a2077ea98342441d00beb986362533b4126b9eb5c4f03cb923801678a458e4e
 
-#EXTINF:-1 tvg-id="ev-0.7029865759645362" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN] - ACC Men's Asia Cup Rising Stars 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796015234~acl=/*~id=76400428740168075276071989308397~hmac=3b5138409b33a505964bc04ed94f71d29d1e4fb464c132c7aba1c0a024beead1
+#EXTINF:-1 tvg-id="ev-0.5572154024571891" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",2nd Test - Day 4 - 30 Nov 2026 [HIN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796037063~acl=/*~id=39949744425089170425858585953937~hmac=9a2077ea98342441d00beb986362533b4126b9eb5c4f03cb923801678a458e4e
 
-#EXTINF:-1 tvg-id="ev-0.34682458933938576" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM] - ACC Men's Asia Cup Rising Stars 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796015234~acl=/*~id=76400428740168075276071989308397~hmac=3b5138409b33a505964bc04ed94f71d29d1e4fb464c132c7aba1c0a024beead1
+#EXTINF:-1 tvg-id="ev-0.5890852786528784" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",2nd Test - Day 4 - 30 Nov 2026 [TAM] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796037063~acl=/*~id=39949744425089170425858585953937~hmac=9a2077ea98342441d00beb986362533b4126b9eb5c4f03cb923801678a458e4e
 
-#EXTINF:-1 tvg-id="ev-0.4519103869481679" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL] - ACC Men's Asia Cup Rising Stars 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796015234~acl=/*~id=76400428740168075276071989308397~hmac=3b5138409b33a505964bc04ed94f71d29d1e4fb464c132c7aba1c0a024beead1
+#EXTINF:-1 tvg-id="ev-0.2474596454095478" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",2nd Test - Day 4 - 30 Nov 2026 [TEL] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796037063~acl=/*~id=39949744425089170425858585953937~hmac=9a2077ea98342441d00beb986362533b4126b9eb5c4f03cb923801678a458e4e
 
-#EXTINF:-1 tvg-id="ev-0.6140726483155607" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg",Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN] - ACC Men's Asia Cup Rising Stars 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796015234~acl=/*~id=76400428740168075276071989308397~hmac=3b5138409b33a505964bc04ed94f71d29d1e4fb464c132c7aba1c0a024beead1
+#EXTINF:-1 tvg-id="ev-0.1703195982438125" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",2nd Test - Day 4 - 30 Nov 2026 [KAN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796037063~acl=/*~id=39949744425089170425858585953937~hmac=9a2077ea98342441d00beb986362533b4126b9eb5c4f03cb923801678a458e4e
 
