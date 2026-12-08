@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 8/12/2026, 14:13:39
+# Generated: 9/12/2026, 02:28:05
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8804,4 +8804,37 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=TiviMate/5.1.0
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="ev-0.41494607114251236" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",FC Barcelona vs Manchester City - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.04976851109051861" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",FC Barcelona vs Manchester City - 9 Dec 2026 [HIN] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.6930289749434128" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",FC Barcelona vs Manchester City - 9 Dec 2026 [TAM] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.7379990546892568" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",FC Barcelona vs Manchester City - 9 Dec 2026 [TEL] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.6337138764144016" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",FC Barcelona vs Manchester City - 9 Dec 2026 [KAN] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.791379467061608" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg",Aston Villa vs PSG - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.20313062880977661" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg",Manchester United vs RB Leipzig - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.2833380413906369" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg",Bayern München vs Slavia Praha - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.7959271091081362" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg",Roma vs Sporting CP - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.2855094606838233" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg",Athens FC vs Galatasaray - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
+
+#EXTINF:-1 tvg-id="ev-0.5367074482781932" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg",Napoli vs Club Brugge - 9 Dec 2026 [ENG] - UEFA Champions League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796803800~acl=/*~id=12976233346363578984180494244162~hmac=22bbd23eb017bd4fcffbffc1f86900abadd43063565c664aecd52b46503cda22
 
