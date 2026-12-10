@@ -9,7 +9,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/allowipmpd_key.php?id=chlajabsdk
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d3Yf3PHX/DRMLIVE-Aggressive-Logo.png" group-title="1-Playlist-Activation",Activate Playlist
-https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNMkRUdzZOa3hYNkRITXcxTmNuMStUNmtUdGF5YWQ5dnpQVFgxYThKZ1F3WmRxd0dDN203dXBIZkx1enRZNGxUNHc9PQ==
+https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNNkoxUjlNSTdDRFF6aHFQRFpmN2NycGZqNEZBd3ljUkUxb0Z0YTltZWtIQkJuNVlOSysrQUhpMk0xSmlvWEQwakE9PQ==
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=2152
@@ -3177,74 +3177,74 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-12
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=699771071
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/701519611.jpeg" group-title="News",Nepal One
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=701519611
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/7010044191776074292113.png" group-title="News",Gulistan News
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7010044191796887654581.png" group-title="News",Gulistan News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=701004419
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/892388087.jpeg" group-title="News",MEDIA9
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=892388087
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6952862721796453120332.png" group-title="News",TV45
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=695286272
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/5669310731796809669504.png" group-title="News",SB News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=566931073
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9054074731796809928942.png" group-title="News",TTN 24
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=905407473
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/775645524.jpeg" group-title="News",Jansetu News
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/892388087.jpeg" group-title="News",MEDIA9
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=892388087
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7756455241796887755876.png" group-title="News",Jansetu News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=775645524
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6952862721796453120332.png" group-title="News",TV45
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=695286272
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/560455707.jpeg" group-title="News",FM News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=560455707
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/560576470.jpeg" group-title="News",C News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=560576470
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/923060617.jpeg" group-title="News",National News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=923060617
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3491415151796809757701.png" group-title="News",KBC News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=349141515
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/0883501881796451653813.png" group-title="News",IN 24 News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=088350188
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3491415151796809757701.png" group-title="News",KBC News
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=349141515
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3546246591796452710299.png" group-title="News",Prime TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=354624659
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2201796462921802.png" group-title="News",IBC 24
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-220
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/012194967.jpeg" group-title="News",Samachar Plus
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=012194967
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4873382591796724687862.png" group-title="News",ABC News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=487338259
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/349456337.jpeg" group-title="News",Kashish News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=349456337
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2201796462921802.png" group-title="News",IBC 24
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-220
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/621146662.png" group-title="News",Soochna India
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=621146662
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7373675351796452635187.png" group-title="News",News11 Bharat
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=737367535
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/621146662.png" group-title="News",Soochna India
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=621146662
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9547221441796450937077.png" group-title="News",AB News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=954722144
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10431796382174535.png" group-title="News",INDIA TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1043
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2731796810908265.png" group-title="News",News India 24 x 7
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-273
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4651796809707135.png" group-title="News",SWADESH NEWS
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-465
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10411796451624949.png" group-title="News",HINDI KHABAR
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1041
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10431796382174535.png" group-title="News",INDIA TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1043
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10511796725021203.png" group-title="News",BANSAL NEWS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1051
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11391796623892083.png" group-title="News",Bharat Express
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1139
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3239607591796810154862.png" group-title="News",Vistaar News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=323960759
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3182967891796450915259.png" group-title="News",22 Scope
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=318296789
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4651796809707135.png" group-title="News",SWADESH NEWS
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-465
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4194902721783422619616.png" group-title="News",KBP Times
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=419490272
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4771796809786331.png" group-title="News",SWARAJ EXPRESS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-477
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-100041780576198942.png" group-title="News",JAN TV
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100041796887731166.png" group-title="News",JAN TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10004
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3182967891796450915259.png" group-title="News",22 Scope
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=318296789
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9704025261796724938266.png" group-title="News",Awaaz India
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=970402526
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6432299041796625302173.png" group-title="News",News Flash
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=643229904
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/853934867.png" group-title="News",The Voice TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=853934867
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/5570011891796809885246.png" group-title="News",Live Samachar Bharat
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=557001189
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/853934867.png" group-title="News",The Voice TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=853934867
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4194902721783422619616.png" group-title="News",KBP Times
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=419490272
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/845967657.jpeg" group-title="News",India News Bangale
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=845967657
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/846111338.jpeg" group-title="News",Living India News
@@ -3323,13 +3323,13 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-409
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10001
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6396655131796382064383.png" group-title="News",ABP Majha
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=639665513
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-2801780598689817.png" group-title="News",HMTV
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2801796887681541.png" group-title="News",HMTV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-280
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/5606680151796451226357.png" group-title="News",Global Punjab
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=560668015
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/417429835.jpeg" group-title="News",News Only
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=417429835
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/099260397.jpeg" group-title="News",CNA
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/0992603971796887964746.png" group-title="News",CNA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=099260397
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/021185003.jpeg" group-title="News",Buletin India
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=021185003
@@ -3337,74 +3337,74 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=021185003
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-20
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9921879861796452683971.png" group-title="News",Prime Media Goa
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=992187986
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2321796724536569.png" group-title="News",6TV TELANGANA
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-232
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-231796392693932.png" group-title="News",DD INDIA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-23
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2321796724536569.png" group-title="News",6TV TELANGANA
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-232
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10591796636762536.png" group-title="News",Big Tv
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1059
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-100101780577504540.png" group-title="News",NE News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10010
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6425105821796452830530.png" group-title="News",RDX Goa
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=642510582
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/737149399.jpeg" group-title="News",Top Marathi News
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=737149399
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2681796448548553.png" group-title="News",News 1st Kannada
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-268
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2981796452735786.png" group-title="News",R KANNADA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-298
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-12111796724636622.png" group-title="News",99 PERCENT
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1211
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-1531.jpg" group-title="News",WIN TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1531
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8463923921796452763743.png" group-title="News",R Plus News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=846392392
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6425105821796452830530.png" group-title="News",RDX Goa
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=642510582
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2681796448548553.png" group-title="News",News 1st Kannada
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-268
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14691780574264464.png" group-title="News",KAIRALI NEWS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1469
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-1494.jpg" group-title="News",NEWS TIME
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1494
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-4251780577696267.png" group-title="News",CVR ENGLISH NEWS
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-425
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-10371780599456010.png" group-title="News",BRK NEWS
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1037
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/545617430.png" group-title="News",DK24x7 News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=545617430
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-1531.jpg" group-title="News",WIN TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1531
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8463923921796452763743.png" group-title="News",R Plus News
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=846392392
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-3851796453022369.png" group-title="News",T NEWS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-385
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4251796887467753.png" group-title="News",CVR ENGLISH NEWS
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-425
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4291796380091923.png" group-title="News",ALJAZEERA HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-429
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/451743007.jpeg" group-title="News",Janataa News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=451743007
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/318157667.jpeg" group-title="News",BHI
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=318157667
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4371796452985482.png" group-title="News",SAAM TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-437
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10371796887936959.png" group-title="News",BRK NEWS
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1037
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14901780577751945.png" group-title="News",Nepal1
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1490
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-16271796725089835.png" group-title="News",CHARDIKLA TIME TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1627
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/643915176.jpeg" group-title="News",Spokesman
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=643915176
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7319087451790839029879.jpg" group-title="News",MBCTV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=731908745
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7359268881790838976038.jpg" group-title="News",ManoramaNews
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=735926888
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14811796452223686.png" group-title="News",MEDIA ONE
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1481
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9809748891796724721011.png" group-title="News",Ajj Di Awaaz Tv
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=980974889
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/451743007.jpeg" group-title="News",Janataa News
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=451743007
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/545617430.png" group-title="News",DK24x7 News
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=545617430
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-4111780599393037.png" group-title="News",I NEWS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-411
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14811796452223686.png" group-title="News",MEDIA ONE
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1481
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/3181576671796887906265.png" group-title="News",BHI
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=318157667
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/738060892.jpeg" group-title="News",Tribe Tv
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=738060892
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9809748891796724721011.png" group-title="News",Ajj Di Awaaz Tv
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=980974889
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8461037981796380720419.png" group-title="News",R Plus Gold
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=846103798
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7601572931790839562972.jpg" group-title="News",RajNewsKannada
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=760157293
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4197245831796392760314.png" group-title="News",Growth Now News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=419724583
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7659966281790839520310.jpg" group-title="News",RajNewsKannada
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=765996628
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7319087451790839029879.jpg" group-title="News",MBCTV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=731908745
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7359268881796822529815.png" group-title="News",ManoramaNews
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=735926888
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4197245831796392760314.png" group-title="News",Growth Now News
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=419724583
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8454205441796385937736.png" group-title="News",ASSAM TALKS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=845420544
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/845532129.jpeg" group-title="News",CTVN AKD PLUS
@@ -3457,8 +3457,6 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10590
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10547
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7065576961796381202856.png" group-title="Entertainment",Shemaroo TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=706557696
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-111796385709118.png" group-title="Entertainment",DD NATIONAL
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-11
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-17.jpg" group-title="Entertainment",DD UTTARAKHAND
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-17
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-2241780577524136.png" group-title="Entertainment",HI DOST
@@ -3487,7 +3485,7 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-21
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1479
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14601796380330622.png" group-title="Entertainment",GOLDMINES 2
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1460
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/699110417.jpeg" group-title="Entertainment",Asianet Me
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6991104171796887880931.png" group-title="Entertainment",Asianet Me
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=699110417
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7000479751796725117411.png" group-title="Entertainment",Chardikala Time TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=700047975
@@ -3497,26 +3495,38 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=976549907
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=735758548
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4177583911796811442299.png" group-title="Entertainment",Sada TV USA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=417758391
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4172432911796811306455.png" group-title="Entertainment",Sanjha TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=417243291
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-2291780577685584.png" group-title="Entertainment",CHANNEL WIN
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-229
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4172432911796811306455.png" group-title="Entertainment",Sanjha TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=417243291
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-39.jpg" group-title="Entertainment",DD SANSAD TV (RAJYA SABHA)
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-39
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2341796636117497.png" group-title="Entertainment",AASTHA KANNADA
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-234
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14661796383522735.png" group-title="Entertainment",JANAM
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1466
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14761780577575349.png" group-title="Entertainment",MATHIMUGAM THOLAIKATCHI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1476
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-15211780576465078.png" group-title="Entertainment",TABBAR HITS
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1521
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-15221796810879901.png" group-title="Entertainment",TOTAL TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1522
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-10014.png" group-title="Entertainment",NL TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10014
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100161796381065598.png" group-title="Entertainment",RAMDHENU
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10016
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-15211780576465078.png" group-title="Entertainment",TABBAR HITS
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1521
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14621780572389956.png" group-title="Entertainment",GS TV
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2701796811778730.png" group-title="Entertainment",R. Bangla
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-270
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-9931796887780043.png" group-title="Entertainment",ANJAN TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-993
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-12371780574435970.png" group-title="Entertainment",KAUMUDY
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1237
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14531796637562206.png" group-title="Entertainment",DARSHANA TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1453
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14621796887556563.png" group-title="Entertainment",GS TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1462
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14821796810382362.png" group-title="Entertainment",MK TELEVISION
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1482
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14991780576269252.png" group-title="Entertainment",ORANGE BANGLA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1499
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-15131780575018760.png" group-title="Entertainment",SAFARI
@@ -3527,18 +3537,6 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1526
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10003
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100121796811162086.png" group-title="Entertainment",NKTV BANGLA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10012
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2341796636117497.png" group-title="Entertainment",AASTHA KANNADA
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-234
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-993.jpg" group-title="Entertainment",ANJAN TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-993
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14531796637562206.png" group-title="Entertainment",DARSHANA TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1453
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2701796811778730.png" group-title="Entertainment",R. Bangla
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-270
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-12371780574435970.png" group-title="Entertainment",KAUMUDY
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1237
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14821796810382362.png" group-title="Entertainment",MK TELEVISION
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1482
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100171796380988380.png" group-title="Entertainment",RANG
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10017
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100191796811206695.png" group-title="Entertainment",SPONDON
@@ -3547,16 +3545,20 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10019
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-461
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-9651796811001774.png" group-title="Entertainment",NIREEKSHANA TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-965
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-13831796383016182.png" group-title="Entertainment",PEPPERS
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1383
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-12711796640483460.png" group-title="Entertainment",VENDAR TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1271
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-13831796383016182.png" group-title="Entertainment",PEPPERS
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1383
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-13891796638858381.png" group-title="Entertainment",NAMBIKKAI TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1389
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14561796637738715.png" group-title="Entertainment",DHOOM
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1456
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-14671780574897675.png" group-title="Entertainment",JEEVAN TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1467
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14701796809720500.png" group-title="Entertainment",KALINGA TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1470
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14861796637670513.png" group-title="Entertainment",NANDIGOSHA TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1486
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-15291796810525862.png" group-title="Entertainment",VOA 340 GLOBAL HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1529
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-16071796640286758.png" group-title="Entertainment",SVBC 4 HINDI
@@ -3567,30 +3569,26 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10009
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10013
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4551796810965004.png" group-title="Entertainment",NHK WORLD HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-455
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14561796637738715.png" group-title="Entertainment",DHOOM
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1456
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14861796637670513.png" group-title="Entertainment",NANDIGOSHA TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1486
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8698010661796380469786.png" group-title="Entertainment",VILLAGE TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=869801066
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10291796811640152.png" group-title="Entertainment",RONGEEN TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1029
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10391796811572087.png" group-title="Entertainment",RUPSHI BANGLA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1039
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-11291780574580989.png" group-title="Entertainment",MANORAMA MAZHAVIL HD
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11291796822458933.png" group-title="Entertainment",MANORAMA MAZHAVIL HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1129
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14741796810203123.png" group-title="Entertainment",MANORANJAN PRIME
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1474
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-16001796624964680.png" group-title="Entertainment",OTV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1600
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-1611.png" group-title="Entertainment",SAIRAM TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1611
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100061796392781542.png" group-title="Entertainment",Jonack
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10006
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100181796380959400.png" group-title="Entertainment",RENGONI
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10018
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14741796810203123.png" group-title="Entertainment",MANORANJAN PRIME
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1474
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100151796811196723.png" group-title="Entertainment",NORTH EAST LIVE
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10015
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100181796380959400.png" group-title="Entertainment",RENGONI
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10018
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8698010661796380469786.png" group-title="Entertainment",VILLAGE TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=869801066
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/845370778.jpeg" group-title="Entertainment",ASIANET
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=845370778
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8457135341796385905208.png" group-title="Entertainment",DD TAMIL HD
@@ -3621,10 +3619,10 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-31
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1617
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-251796539394814.webp" group-title="Infotainment",DD NORTH EAST
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-25
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-321796389033424.png" group-title="Infotainment",DD ARUNPRABHA
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-32
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-301796623414432.png" group-title="Infotainment",DD SAHYADRI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-30
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-321796389033424.png" group-title="Infotainment",DD ARUNPRABHA
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-32
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-371796389069849.png" group-title="Infotainment",DD BANGLA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-37
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-261796623164769.png" group-title="Infotainment",DD PODHIGAI
@@ -3643,16 +3641,12 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1461
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-227
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-14591796380195777.png" group-title="Movies",GOLDMINES
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1459
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-100021780574135854.png" group-title="Movies",FAKT MARATHI
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10002
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8646645741796383160900.png" group-title="Movies",ROJA MOVIES
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=864664574
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2761796811168779.png" group-title="Movies",STUDIO ONE PLUS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-276
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/695291646.jpg" group-title="Movies",Oscar Movies
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6952916461796821115668.png" group-title="Movies",Oscar Movies
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=695291646
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/697303762.jpeg" group-title="Movies",Fakt Marathi
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=697303762
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-100071796725370605.png" group-title="Movies",MAHA MOVIE
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10007
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2331796725616130.png" group-title="Movies",OSCAR MOVIES BHOJPURI
@@ -3693,14 +3687,14 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1213
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=818016520
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/6968763461796383586434.png" group-title="Music",Sangeet Marathi
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=696876346
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/417479419.jpeg" group-title="Music",Just In
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=417479419
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/4173442361796725581872.png" group-title="Music",Only Music
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=417344236
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/506606480.jpeg" group-title="Music",Punjabi Hits
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=506606480
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/417479419.jpeg" group-title="Music",Just In
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=417479419
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7387806861796383232743.png" group-title="Music",Global Desi
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=738780686
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/506606480.jpeg" group-title="Music",Punjabi Hits
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=506606480
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11431796383641448.png" group-title="Music",SANGEETH BANGLA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1143
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8185012301796383485006.png" group-title="Music",PTC MUSIC
@@ -3709,20 +3703,20 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=818501230
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-221
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-3931796725675952.png" group-title="Lifestyle & Education",VANITHA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-393
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-3951796540091348.png" group-title="Lifestyle & Education",CVR HEALTH
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-3951796888006407.png" group-title="Lifestyle & Education",CVR HEALTH
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-395
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10561.jpg" group-title="Lifestyle & Education",DD MIZORAM
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10561
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10580.jpg" group-title="Lifestyle & Education",DD HARYANA
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10580
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10587.jpg" group-title="Lifestyle & Education",DD UP
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10587
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10559.jpg" group-title="Lifestyle & Education",DD KASHIR
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10559
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105611796887489348.png" group-title="Lifestyle & Education",DD MIZORAM
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10561
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105751796539699148.webp" group-title="Lifestyle & Education",DD PUNJABI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10575
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10580.jpg" group-title="Lifestyle & Education",DD HARYANA
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10580
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105821796539489656.webp" group-title="Lifestyle & Education",DD MALAYALAM
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10582
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10587.jpg" group-title="Lifestyle & Education",DD UP
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10587
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-106011796539586333.webp" group-title="Lifestyle & Education",DD CHANDANA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10601
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10562.jpg" group-title="Lifestyle & Education",DD ODIA
@@ -3731,16 +3725,16 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10562
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10583
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10599.jpg" group-title="Lifestyle & Education",DD MEGHALAYA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10599
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10589.jpg" group-title="Lifestyle & Education",DD Jharkhand
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10589
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105861796724469192.png" group-title="Lifestyle & Education",DD HIMANCHAL
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10586
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105921796724426248.png" group-title="Lifestyle & Education",DD GOA
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10592
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10570.jpg" group-title="Lifestyle & Education",DD URDU
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10570
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105711796622667946.png" group-title="Lifestyle & Education",DD CHHATISGARH
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10571
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105861796724469192.png" group-title="Lifestyle & Education",DD HIMANCHAL
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10586
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/PBha-10589.jpg" group-title="Lifestyle & Education",DD Jharkhand
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10589
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105921796724426248.png" group-title="Lifestyle & Education",DD GOA
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10592
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105731796622774245.png" group-title="Lifestyle & Education",DD GIRNAR
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=PBha-10573
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-108351796637583201.png" group-title="Lifestyle & Education",DD Rajasthan
@@ -3761,14 +3755,14 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=376927479
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=923146139
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-9891796638525565.png" group-title="Religious & Devotional",JINVANI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-989
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/2259986791796639911724.png" group-title="Religious & Devotional",Shree shyam tv
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=225998679
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4751796639791501.png" group-title="Religious & Devotional",SANT WANI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-475
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/0476180851796639596185.png" group-title="Religious & Devotional",SANMARG TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=047618085
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/2259986791796639911724.png" group-title="Religious & Devotional",Shree shyam tv
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=225998679
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7361514681796636156304.png" group-title="Religious & Devotional",Aastha
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=736151468
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/0476180851796639596185.png" group-title="Religious & Devotional",SANMARG TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=047618085
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/759584783.png" group-title="Religious & Devotional",AOneImagine
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=759584783
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8464628541796639024794.png" group-title="Religious & Devotional",PRARTHANA
@@ -3797,28 +3791,28 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-961
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-397
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-4531796636280122.png" group-title="Religious & Devotional",ANGEL TV HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-453
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8741352611796811247517.png" group-title="Religious & Devotional",Shiksha TV HD
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=874135261
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9809135471796639297054.png" group-title="Religious & Devotional",Ratwara Sahib
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=980913547
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/200924683.png" group-title="Religious & Devotional",Gujarati devotional
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=200924683
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/980752311.jpeg" group-title="Religious & Devotional",Desi Vaid
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=980752311
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9806941101796636218047.png" group-title="Religious & Devotional",Aatma Tv
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=980694110
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/076060810.png" group-title="Religious & Devotional",BlessingTV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=076060810
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8741352611796811247517.png" group-title="Religious & Devotional",Shiksha TV HD
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=874135261
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-2781780573711043.png" group-title="Religious & Devotional",SUBHAVARTHA TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-278
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7624885611795080193667.png" group-title="Religious & Devotional",GODTV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=762488561
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9806941101796636218047.png" group-title="Religious & Devotional",Aatma Tv
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=980694110
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/980752311.jpeg" group-title="Religious & Devotional",Desi Vaid
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=980752311
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11351796640009794.png" group-title="Religious & Devotional",SRI SANKARA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1135
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8265723261796638826820.png" group-title="Religious & Devotional",MAHOTSAV TV
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=826572326
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/076060810.png" group-title="Religious & Devotional",BlessingTV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=076060810
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7660750721790840188988.jpg" group-title="Religious & Devotional",SVBC3Kannada
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=766075072
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7624885611795080193667.png" group-title="Religious & Devotional",GODTV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=762488561
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/118881340.jpeg" group-title="Religious & Devotional",Sach channel
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=118881340
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/845811754.jpeg" group-title="Religious & Devotional",FATEH TV
