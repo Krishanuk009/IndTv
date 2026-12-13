@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 12/12/2026, 15:28:21
+# Generated: 13/12/2026, 07:14:21
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8805,9 +8805,18 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.0513877572267728" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030972/1796984968433919_AWCU19_12Dec_Bangladesh_vs_Sri_Lanka_live_landscape_thumb.jpg",Bangladesh vs Sri Lanka - 12 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4
+#EXTINF:-1 tvg-id="ev-0.5264245261846421" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [ENG] - UFC 335 - Oliveira vs Lopes
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797169396~acl=/*~id=37892575336742448956804352363815~hmac=c5f696f3acb0b4197e463811c3037358ea8353679ad13c0a119570e1ac3833d4
 
-#EXTINF:-1 tvg-id="ev-0.9676441526764845" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797112436~acl=/*~id=84288389359804478328012466633753~hmac=65979679c02c2e06de65838b30cdecabe8d527fcf025588ea3365592b6303ac4
+#EXTINF:-1 tvg-id="ev-0.9465506555770126" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [HIN] - UFC 335 - Oliveira vs Lopes
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/UFC_UFC31212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797169396~acl=/*~id=37892575336742448956804352363815~hmac=c5f696f3acb0b4197e463811c3037358ea8353679ad13c0a119570e1ac3833d4
+
+#EXTINF:-1 tvg-id="ev-0.42554268744171286" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TAM] - UFC 335 - Oliveira vs Lopes
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFC31212/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797169396~acl=/*~id=37892575336742448956804352363815~hmac=c5f696f3acb0b4197e463811c3037358ea8353679ad13c0a119570e1ac3833d4
+
+#EXTINF:-1 tvg-id="ev-0.3111974671798695" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [TEL] - UFC 335 - Oliveira vs Lopes
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/UFC_UFC31212/TEL/std_lrh-800300010.m3u8?hdnea=exp=1797169396~acl=/*~id=37892575336742448956804352363815~hmac=c5f696f3acb0b4197e463811c3037358ea8353679ad13c0a119570e1ac3833d4
+
+#EXTINF:-1 tvg-id="ev-0.594856064491677" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg",UFC 335 - Oliveira vs Lopes - 13 Dec 2026 [KAN] - UFC 335 - Oliveira vs Lopes
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/UFC_UFC31212/KAN/std_lrh-800300010.m3u8?hdnea=exp=1797169396~acl=/*~id=37892575336742448956804352363815~hmac=c5f696f3acb0b4197e463811c3037358ea8353679ad13c0a119570e1ac3833d4
 
