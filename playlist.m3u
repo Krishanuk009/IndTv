@@ -9,49 +9,55 @@
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/allowipmpd_key.php?id=chlajabsdk
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d3Yf3PHX/DRMLIVE-Aggressive-Logo.png" group-title="1-Playlist-Activation",Activate Playlist
-https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNK2FNelVDdDBJZ253NFdTc1l4bGFqSUh6V1paZ29FT21Pa3c3Y1MrOGNndEdFbFZXVEhwUnhPVzlRSG05K2V2REE9PQ==
+https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNd1lCOUNmcWV2RDhRTmVFbS9VSHVVNlNjeSsrUzVjR1k0RmJEd0p2LytDaHo5WUZzdEQrWi9qeVNkUHBFQzZqVUE9PQ==
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=2152
-#EXTINF:-1 tvg-logo="http://p-img.movetv.com/1280x720/086f8021c12d9ec29a9f1a2c2a468ae1.png" group-title="FIFA WC 2026",Fox4K
+#EXTINF:-1 tvg-logo="http://p-img.movetv.com/1280x720/086f8021c12d9ec29a9f1a2c2a468ae1.png" group-title="Sports",Fox4K
 https://la.drmlive.net/tp/sling-2152.mpd
 
-#EXTINF:-1 group-title="FIFA WC 2026" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN1White16x9._SL170_FMpng_.png",TSN 1
+#EXTINF:-1 group-title="Sports" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN1White16x9._SL170_FMpng_.png",TSN 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
-#EXTINF:-1 group-title="FIFA WC 2026" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN2White16x9._SL170_FMpng_.png",TSN 2
+#EXTINF:-1 group-title="Sports" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN2White16x9._SL170_FMpng_.png",TSN 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
-#EXTINF:-1 group-title="FIFA WC 2026" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN3White16x9._SL170_FMpng_.png",TSN 3
+#EXTINF:-1 group-title="Sports" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN3White16x9._SL170_FMpng_.png",TSN 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 group-title="FIFA WC 2026" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN4White16x9._SL170_FMpng_.png",TSN 4
+#EXTINF:-1 group-title="Sports" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN4White16x9._SL170_FMpng_.png",TSN 4
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
-#EXTINF:-1 group-title="FIFA WC 2026" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN5White16x9._SL170_FMpng_.png",TSN 5
+#EXTINF:-1 group-title="Sports" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/TSN5White16x9._SL170_FMpng_.png",TSN 5
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
-#EXTINF:-1 tvg-id="143327" tvg-logo="https://metaimg.sundirectgo.in/143327/1000x1500_Unite8Sports1HD_143327_59a8f8d7-49f0-4481-b4c0-3d61a38d9e46.jpg" group-title="FIFA WC 2026", Unite8 Sports 1HD (Sungo)
+#EXTINF:-1 tvg-id="143327" tvg-logo="https://metaimg.sundirectgo.in/epgChannels/143327_a984fa68-ec0e-4c15-88c6-2dd570bd5e20.png" group-title="Sports", Unite8 Sports 1HD (Sungo)
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/sungo-wv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 https://mix.drmlive.net/mix/engUnite81.mpd
 
-#EXTINF:-1 tvg-id="144982" tvg-logo="https://metaimg.sundirectgo.in/144982/1000x1500_Unite8Sports2HD_144982_66568700-b64a-4638-9ea5-613125b595f5.jpg" group-title="FIFA WC 2026", Unite8 Sports 2HD (Sungo)
+#EXTINF:-1 tvg-id="144982" tvg-logo="https://metaimg.sundirectgo.in/epgChannels/144982_0f9777b3-3f48-4035-8685-0de6ffe8b672.png" group-title="Sports", Unite8 Sports 2HD (Sungo)
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/sungo-wv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 https://mix.drmlive.net/mix/engUnite82.mpd
+
+#EXTINF:-1 tvg-id="144727" tvg-logo="https://metaimg.sundirectgo.in/epgChannels/144727_e18837a8-f5a4-4982-a121-8fb92e6502b7.png" group-title="Sports", Eurosports HD (Sungo)
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/sungo-wv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+https://mix.drmlive.net/mix/engeurosport.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=22
@@ -3247,8 +3253,6 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=853934867
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=419490272
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/845967657.jpeg" group-title="News",India News Bangale
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=845967657
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/846111338.jpeg" group-title="News",Living India News
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=846111338
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/8462818291795592276200.png" group-title="News",NEWS24
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=846281829
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/846606528.jpeg" group-title="News",SADHANA PRIME NEWS
@@ -3341,6 +3345,8 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=992187986
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-23
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2321796724536569.png" group-title="News",6TV TELANGANA
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-232
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-269.png" group-title="News",INDIA AHEAD
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-269
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10591796636762536.png" group-title="News",Big Tv
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1059
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-100101780577504540.png" group-title="News",NE News
@@ -3653,7 +3659,7 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=695291646
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-10007
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-2331796725616130.png" group-title="Movies",OSCAR MOVIES BHOJPURI
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-233
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/pishow-131780572608167.png" group-title="Sports",DD SPORTS
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-131797227746478.png" group-title="Sports",DD SPORTS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-13
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11611796392719753.png" group-title="Sports",DD SPORTS HD
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1161
