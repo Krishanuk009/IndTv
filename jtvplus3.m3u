@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 18/12/2026, 08:20:25
+# Generated: 18/12/2026, 14:25:29
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8805,6 +8805,6 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.5448582796275684" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",1st ODI - 18 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797605050~acl=/*~id=74385814057358514202449761801061~hmac=58235fb1c6d6ecc50a8b84163d366982d53caa2dc9eb01d8ea423b5664ac3d0d
+#EXTINF:-1 tvg-id="ev-0.8283420459233685" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797626876~acl=/*~id=26258354884142676636025977564454~hmac=791dad97daef36c5a5136e449ebbc082ef47d400560a4b347776690816457d32
 
