@@ -9,7 +9,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/allowipmpd_key.php?id=chlajabsdk
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d3Yf3PHX/DRMLIVE-Aggressive-Logo.png" group-title="1-Playlist-Activation",Activate Playlist
-https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNellJWDBkNG9hM096YXliSmRKSjUzeFFaSENPa01xcWxkYlgza0s3TWVVbUdWM211Q0xsdGxqbmEwOHV1RmNBbnc9PQ==
+https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNMDVicHlZTUc0Z3dwVS96Nk00K0NrM25vVW8rVGEzdzF0WnF6U2s4RlhZRVBHUGhXYW8xNktYcGZWU0FzSXp6V0E9PQ==
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=2152
@@ -416,6 +416,7 @@ https://la.drmlive.net/tp/sliv-sony.m3u8
 #https://bd.drmlive.net/toffee/cdn/live/sonysab_hd/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Entertainment",SONY SAB HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-sab.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -425,114 +426,94 @@ https://la.drmlive.net/tp/sliv-sab.m3u8
 https://la.drmlive.net/tp/sling-1521.mpd
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Entertainment",SONY PAL
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-pal.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Movie",SONY WAH
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-wah.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/SET_MAX.png" group-title="Movie",SONY MAX
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-max.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Movie",SONY MAX HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-maxhd.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Movie",SONY MAX2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-max2.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports",SONY TEN 1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten1.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_2.png" group-title="Sports",SONY TEN 2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten2.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_3.png" group-title="Sports",SONY TEN 3
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten3.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen4_SD_Logo_CLR.png" group-title="Sports",SONY TEN 4 
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten4.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_SD_Logo_CLR.png" group-title="Sports",SONY TEN 5 
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten5.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Sports",SONY TEN 1 HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten1hd.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Sports",SONY TEN 2 HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten2hd.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sports",SONY TEN 3 HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten3hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen4_HD_Logo_CLR.png" group-title="Sports",SONY TEN 4 HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten4hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png" group-title="Sports",SONY TEN 5 HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten5hd.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Documentary",SONY BBC EARTH
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-bbc.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Yay_Hindi.png" group-title="Kids",SONY YAY
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-yay.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="ENG Movies",SONY PIX HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-pix.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Entertainment",SONY MARATHI
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-marathi.m3u8
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Entertainment",SONY AATH 
+#KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-aath.m3u8
 
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=hboastro
-#EXTINF:-1 tvg-id=ts1281 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/1280px-HBO_logo.svg.png" group-title="ENG Movies",HBO
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-https://mix.drmlive.net/mix/enghboastro.mpd
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=hbofamilyastro
-#EXTINF:-1 tvg-id=ts1280 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuyyg_DOKWkpsdhMHlQRNF0gWjbg85w80oGQ&s" group-title="ENG Movies",HBO Family
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-https://mix.drmlive.net/mix/enghbofamilyastro.mpd
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=hbohits
-#EXTINF:-1 tvg-id=ts1279 tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/HBOHits-ASIA.png" group-title="ENG Movies",HBO Hits
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-https://mix.drmlive.net/mix/enghbohits.mpd
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=hbosig
-#EXTINF:-1 tvg-id=ts1278 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/HBO_Signature_Asia.png" group-title="ENG Movies",HBO Signature
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-#https://mix.drmlive.net/mix/enghbosig.mpd
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=cinemax
-#EXTINF:-1 tvg-id=ts1282 tvg-logo="https://logowik.com/content/uploads/images/cinemax7120.jpg" group-title="ENG Movies",Cinemax
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-https://mix.drmlive.net/mix/engcinemax.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=paramount
 #EXTINF:-1 tvg-id=ts1274 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Paramount_Global_Logo.svg/2560px-Paramount_Global_Logo.svg.png" group-title="ENG Movies",Paramount
 #EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-#https://mix.drmlive.net/mix/engparamount.mpd
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/eng_key.php?id=warnertv
-#EXTINF:-1 tvg-id=ts1264 tvg-logo="https://logowik.com/content/uploads/images/warner-tv4266.logowik.com.webp" group-title="ENG Movies",Warner TV
-#EXTVLCOPT:http-user-agent=user-agent Mozilla/5.0 (Linux; Android 10; MI 9 Build/QKQ1.190825.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/111.0.5563.58 Mobile Safari/537.36
-#https://mix.drmlive.net/mix/engwarnertv.mpd
+https://mix.drmlive.net/mix/engparamount.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3227,8 +3208,6 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-273
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-465
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10411796451624949.png" group-title="News",HINDI KHABAR
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1041
-#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10431796382174535.png" group-title="News",INDIA TV
-https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1043
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-10511796725021203.png" group-title="News",BANSAL NEWS
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=pishow-1051
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/pishow-11391796623892083.png" group-title="News",Bharat Express
@@ -3439,6 +3418,8 @@ https://mix.drmlive.net/mix/playboxtv.m3u8?id=138142179
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=081870724
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/9865372181796393062322.png" group-title="News",punjabplus
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=986537218
+#EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/594366748.png" group-title="News",INDIA TV
+https://mix.drmlive.net/mix/playboxtv.m3u8?id=594366748
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/7681970951790838640961.jpg" group-title="News",Indian News Gujarat
 https://mix.drmlive.net/mix/playboxtv.m3u8?id=768197095
 #EXTINF:-1 tvg-logo="https://playboxtv-vod.multitvsolution.com/media.playboxtv.in/content/liveTv/compressed/PBha-105461796380479591.png" group-title="News",GOOD NEWS TODAY
