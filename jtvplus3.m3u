@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 21/12/2026, 12:01:24
+# Generated: 21/12/2026, 21:51:05
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8818,4 +8818,10 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=TiviMate/5.1.0
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="ev-0.35565738760934174" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a
+
+#EXTINF:-1 tvg-id="ev-0.10462238379620414" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a
 
