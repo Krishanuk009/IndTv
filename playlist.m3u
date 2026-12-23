@@ -9,7 +9,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/allowipmpd_key.php?id=chlajabsdk
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d3Yf3PHX/DRMLIVE-Aggressive-Logo.png" group-title="1-Playlist-Activation",Activate Playlist
-https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNMW9Uc1VjVzVTem8yUGlIcXZtWkZ1WnJETHpFS3pQcU1qNU40NThOYWJwS0ZPQzhxQU1OMnpjUU42U2EvQlFpNHc9PQ==
+https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNMDVicHlZTUc0Z3dwVS96Nk00K0NrMEVjVDd0WVlMcUk1VnR0eStFalAyMmUrTUpsM1FRYk5oQjlvdkRZK29SVEE9PQ==
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=2152
@@ -445,43 +445,43 @@ https://la.drmlive.net/tp/sliv-maxhd.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-max2.m3u8
 
-#EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports",SONY TEN 1
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_302.webp" group-title="Sports",SONY TEN 1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten1.m3u8
 
-#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_2.png" group-title="Sports",SONY TEN 2
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_303.webp" group-title="Sports",SONY TEN 2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten2.m3u8
 
-#EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_3.png" group-title="Sports",SONY TEN 3
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_304.webp" group-title="Sports",SONY TEN 3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten3.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen4_SD_Logo_CLR.png" group-title="Sports",SONY TEN 4 
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_305.webp" group-title="Sports",SONY TEN 4 
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten4.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_SD_Logo_CLR.png" group-title="Sports",SONY TEN 5 
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_306.webp" group-title="Sports",SONY TEN 5 
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten5.m3u8
 
-#EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Sports",SONY TEN 1 HD
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_307.webp" group-title="Sports",SONY TEN 1 HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten1hd.m3u8
 
-#EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Sports",SONY TEN 2 HD
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_308.webp" group-title="Sports",SONY TEN 2 HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten2hd.m3u8
 
-#EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sports",SONY TEN 3 HD
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_310.webp" group-title="Sports",SONY TEN 3 HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten3hd.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen4_HD_Logo_CLR.png" group-title="Sports",SONY TEN 4 HD
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_311.webp" group-title="Sports",SONY TEN 4 HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten4hd.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png" group-title="Sports",SONY TEN 5 HD
+#EXTINF:-1 tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_313.webp" group-title="Sports",SONY TEN 5 HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://la.drmlive.net/tp/sliv-ten5hd.m3u8
 
