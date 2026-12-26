@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 27/12/2026, 00:39:30
+# Generated: 27/12/2026, 04:39:38
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8818,4 +8818,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=TiviMate/5.1.0
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="ev-0.7441333145084742" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg",Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG] - Women's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78
 
