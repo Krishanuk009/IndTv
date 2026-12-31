@@ -9,7 +9,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_key=https://mix.drmlive.net/mix/allowipmpd_key.php?id=chlajabsdk
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d3Yf3PHX/DRMLIVE-Aggressive-Logo.png" group-title="1-Playlist-Activation",Activate Playlist
-https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNOWZLNk5NeDhIeGU1SC9XdDYrYjdvcXRqcnVzRHRyL0RFeVVWYmM0N0ZpOFd1ZlljZU1GdHJ5eDJ5WVUwZmcxSnc9PQ==
+https://mix.drmlive.net/mix/actchaljabsdk.mpd?token=YWJTTzZKeWI2amJwZ3FJY0hHb1RNNkoxUjlNSTdDRFF6aHFQRFpmN2NycUp0SE1pNWdZcm9yWGVaL2t6NWVnK0dYMStIYlVwKzRHdlBDQWR0dnNGM1E9PQ==
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://la.drmlive.net/tp/sling_ck?id=2152
@@ -2976,12 +2976,12 @@ https://jt.drmlive.net/jiotvplus/518.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=519
 https://jt.drmlive.net/jiotvplus/519.mpd
 
-#EXTINF:-1 tvg-id="520" tvg-name="Sansad TV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Rajyasabha.png" group-title="News", Sansad TV HD
+#EXTINF:-1 tvg-id="520" tvg-name="Sansad TV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SansadTVHD.png" group-title="News", Sansad TV HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=520
 https://jt.drmlive.net/jiotvplus/520.mpd
 
-#EXTINF:-1 tvg-id="522" tvg-name="Sansad TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Loksabha_TV.png" group-title="News", Sansad TV
+#EXTINF:-1 tvg-id="522" tvg-name="Sansad TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SansadTV.png" group-title="News", Sansad TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=522
 https://jt.drmlive.net/jiotvplus/522.mpd
@@ -3544,10 +3544,8 @@ https://jt.drmlive.net/jiotvplus/662.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=664
 https://jt.drmlive.net/jiotvplus/664.mpd
 
-#EXTINF:-1 tvg-id="665" tvg-name="HM TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/HM_TV.png" group-title="News", HM TV
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=665
-https://jt.drmlive.net/jiotvplus/665.mpd
+#EXTINF:-1 tvg-id="665" tvg-name="HM TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/hmtv.png" group-title="News", HM TV
+https://jt.drmlive.net/jiotvplus/665.m3u8
 
 #EXTINF:-1 tvg-id="666" tvg-name="ABN Andhra Jyothi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png" group-title="News", ABN Andhra Jyothi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3789,7 +3787,7 @@ https://jt.drmlive.net/jiotvplus/724.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=725
 https://jt.drmlive.net/jiotvplus/725.mpd
 
-#EXTINF:-1 tvg-id="726" tvg-name="DD Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD5_Podhigai.png" group-title="Entertainment", DD Tamil
+#EXTINF:-1 tvg-id="726" tvg-name="DD Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DDTamil.png" group-title="Entertainment", DD Tamil
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=726
 https://jt.drmlive.net/jiotvplus/726.mpd
@@ -4039,6 +4037,9 @@ https://jt.drmlive.net/jiotvplus/792.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=794
 https://jt.drmlive.net/jiotvplus/794.mpd
 
+#EXTINF:-1 tvg-id="795" tvg-name="testa" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wellness.png" group-title="Lifestyle", testa
+https://jt.drmlive.net/jiotvplus/795.m3u8
+
 #EXTINF:-1 tvg-id="796" tvg-name="Peppers TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png" group-title="Entertainment", Peppers TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=796
@@ -4129,7 +4130,7 @@ https://jt.drmlive.net/jiotvplus/829.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=830
 https://jt.drmlive.net/jiotvplus/830.mpd
 
-#EXTINF:-1 tvg-id="831" tvg-name="Living India News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Living_India_News.png" group-title="News", Living India News
+#EXTINF:-1 tvg-id="831" tvg-name="Living India News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/LivingIndiaNews1.png" group-title="News", Living India News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=831
 https://jt.drmlive.net/jiotvplus/831.mpd
@@ -4188,16 +4189,6 @@ https://jt.drmlive.net/jiotvplus/851.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=852
 https://jt.drmlive.net/jiotvplus/852.mpd
-
-#EXTINF:-1 tvg-id="853" tvg-name="Sony BBC Earth HD Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthTam.png" group-title="Infotainment", Sony BBC Earth HD Tamil
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=853
-https://jt.drmlive.net/jiotvplus/853.mpd
-
-#EXTINF:-1 tvg-id="854" tvg-name="Sony BBC Earth HD Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthTel.png" group-title="Infotainment", Sony BBC Earth HD Telugu
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=854
-https://jt.drmlive.net/jiotvplus/854.mpd
 
 #EXTINF:-1 tvg-id="855" tvg-name="Total TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Total_TV.png" group-title="News", Total TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4349,7 +4340,7 @@ https://jt.drmlive.net/jiotvplus/906.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=907
 https://jt.drmlive.net/jiotvplus/907.mpd
 
-#EXTINF:-1 tvg-id="908" tvg-name="Newslive Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Indradhanu.png" group-title="News", Newslive Bangla
+#EXTINF:-1 tvg-id="908" tvg-name="Newslive Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsliveBangla.png" group-title="News", Newslive Bangla
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=908
 https://jt.drmlive.net/jiotvplus/908.mpd
@@ -4921,9 +4912,6 @@ https://jt.drmlive.net/jiotvplus/1146.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1148
 https://jt.drmlive.net/jiotvplus/1148.mpd
-
-#EXTINF:-1 tvg-id="1151" tvg-name="Rangamanch" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rangmanchtv.png" group-title="Entertainment", Rangamanch
-https://jt.drmlive.net/jiotvplus/1151.m3u8
 
 #EXTINF:-1 tvg-id="1153" tvg-name="Asianet Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asianet_Movies.png" group-title="Movies", Asianet Movies
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -5583,12 +5571,6 @@ https://jt.drmlive.net/jiotvplus/1554.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1555
 https://jt.drmlive.net/jiotvplus/1555.mpd
 
-#EXTINF:-1 tvg-id="1561" tvg-name="Sristi TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sristitv.png" group-title="Infotainment", Sristi TV
-https://jt.drmlive.net/jiotvplus/1561.m3u8
-
-#EXTINF:-1 tvg-id="1568" tvg-name="Atmadarshan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/atmadarshantv.png" group-title="Devotional", Atmadarshan TV
-https://jt.drmlive.net/jiotvplus/1568.m3u8
-
 #EXTINF:-1 tvg-id="1598" tvg-name="FTV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/FTV_HD.png" group-title="Lifestyle", FTV HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1598
@@ -5809,7 +5791,7 @@ https://jt.drmlive.net/jiotvplus/1798.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1799
 https://jt.drmlive.net/jiotvplus/1799.mpd
 
-#EXTINF:-1 tvg-id="1834" tvg-name="Green Chillies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Green_Chillies_TV.png" group-title="Entertainment", Green Chillies
+#EXTINF:-1 tvg-id="1834" tvg-name="Green Chillies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GreenChillies.png" group-title="Entertainment", Green Chillies
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1834
 https://jt.drmlive.net/jiotvplus/1834.mpd
@@ -5888,9 +5870,6 @@ https://jt.drmlive.net/jiotvplus/1891.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=1896
 https://jt.drmlive.net/jiotvplus/1896.mpd
-
-#EXTINF:-1 tvg-id="1901" tvg-name="Adhyatma TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/adhyatmatv.png" group-title="Devotional", Adhyatma TV
-https://jt.drmlive.net/jiotvplus/1901.m3u8
 
 #EXTINF:-1 tvg-id="1906" tvg-name="Times Now Navbharat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png" group-title="News", Times Now Navbharat
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6029,9 +6008,6 @@ https://jt.drmlive.net/jiotvplus/2031.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=2064
 https://jt.drmlive.net/jiotvplus/2064.mpd
-
-#EXTINF:-1 tvg-id="2077" tvg-name="Gangaur" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gangaur.png" group-title="Entertainment", Gangaur
-https://jt.drmlive.net/jiotvplus/2077.m3u8
 
 #EXTINF:-1 tvg-id="2079" tvg-name="Bharat 24" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_24.png" group-title="News", Bharat 24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6357,9 +6333,6 @@ https://jt.drmlive.net/jiotvplus/2936.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=2947
 https://jt.drmlive.net/jiotvplus/2947.mpd
 
-#EXTINF:-1 tvg-id="2954" tvg-name="TV45" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tv45.png" group-title="News", TV45
-https://jt.drmlive.net/jiotvplus/2954.m3u8
-
 #EXTINF:-1 tvg-id="2956" tvg-name="ETV Plus HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Plus_HD.png" group-title="Entertainment", ETV Plus HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=2956
@@ -6490,7 +6463,7 @@ https://jt.drmlive.net/jiotvplus/3041.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3043
 https://jt.drmlive.net/jiotvplus/3043.mpd
 
-#EXTINF:-1 tvg-id="3045" tvg-name="Tamil Janam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png" group-title="News", Tamil Janam
+#EXTINF:-1 tvg-id="3045" tvg-name="Tamil Janam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TamilJanam.png" group-title="News", Tamil Janam
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3045
 https://jt.drmlive.net/jiotvplus/3045.mpd
@@ -6534,6 +6507,9 @@ https://jt.drmlive.net/jiotvplus/3068.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3070
 https://jt.drmlive.net/jiotvplus/3070.mpd
+
+#EXTINF:-1 tvg-id="3075" tvg-name="Shemaroo Bollywood" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/smrbol.png" group-title="Movies", Shemaroo Bollywood
+https://jt.drmlive.net/jiotvplus/3075.m3u8
 
 #EXTINF:-1 tvg-id="3083" tvg-name="Sundrani TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sundrani_TV.png" group-title="Entertainment", Sundrani TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6597,6 +6573,9 @@ https://jt.drmlive.net/jiotvplus/3100.mpd
 
 #EXTINF:-1 tvg-id="3106" tvg-name="News18 JKLH NW18" tvg-logo="" group-title="News", News18 JKLH NW18
 https://jt.drmlive.net/jiotvplus/3106.m3u8
+
+#EXTINF:-1 tvg-id="3107" tvg-name="Bhakthi Siri " tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/bhakhtisiri.png" group-title="Devotional", Bhakthi Siri 
+https://jt.drmlive.net/jiotvplus/3107.m3u8
 
 #EXTINF:-1 tvg-id="3108" tvg-name="Garvi Gujarat Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Garvi_Gujarat_Gujarati.png" group-title="News", Garvi Gujarat Gujarati
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6778,21 +6757,6 @@ https://jt.drmlive.net/jiotvplus/3162.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3166
 https://jt.drmlive.net/jiotvplus/3166.mpd
 
-#EXTINF:-1 tvg-id="3174" tvg-name="Malyalam Naaptol" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Malyalam_Naaptol.png" group-title="Shopping", Malyalam Naaptol
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3174
-https://jt.drmlive.net/jiotvplus/3174.mpd
-
-#EXTINF:-1 tvg-id="3175" tvg-name="Tamil Naaptol" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamil_Naaptol.png" group-title="Shopping", Tamil Naaptol
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3175
-https://jt.drmlive.net/jiotvplus/3175.mpd
-
-#EXTINF:-1 tvg-id="3176" tvg-name="Telugu Naaptol" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Telugu_Naaptol.png" group-title="Shopping", Telugu Naaptol
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3176
-https://jt.drmlive.net/jiotvplus/3176.mpd
-
 #EXTINF:-1 tvg-id="3177" tvg-name="Adhya Bhakti" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Adhya_Bhakti.png" group-title="Devotional", Adhya Bhakti
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3177
@@ -6822,9 +6786,6 @@ https://jt.drmlive.net/jiotvplus/3184.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3187
 https://jt.drmlive.net/jiotvplus/3187.mpd
-
-#EXTINF:-1 tvg-id="3201" tvg-name="Sana TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sanatv.png" group-title="Entertainment", Sana TV
-https://jt.drmlive.net/jiotvplus/3201.m3u8
 
 #EXTINF:-1 tvg-id="3204" tvg-name="Penta TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Penta_TV.png" group-title="Sports", Penta TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6873,9 +6834,6 @@ https://jt.drmlive.net/jiotvplus/3232.mpd
 
 #EXTINF:-1 tvg-id="3233" tvg-name="News18 International NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_International_NW18.png" group-title="News", News18 International NW18
 https://jt.drmlive.net/jiotvplus/3233.m3u8
-
-#EXTINF:-1 tvg-id="3237" tvg-name="Namma Bangalore" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nammatv.png" group-title="Entertainment", Namma Bangalore
-https://jt.drmlive.net/jiotvplus/3237.m3u8
 
 #EXTINF:-1 tvg-id="3239" tvg-name="Mahaa Bhakthi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mahaa_Bhakthi.png" group-title="Devotional", Mahaa Bhakthi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6950,16 +6908,13 @@ https://jt.drmlive.net/jiotvplus/3278.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3279
 https://jt.drmlive.net/jiotvplus/3279.mpd
 
-#EXTINF:-1 tvg-id="3281" tvg-name="Mahua Play" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuaplay.png" group-title="Movies", Mahua Play
-https://jt.drmlive.net/jiotvplus/3281.m3u8
-
 #EXTINF:-1 tvg-id="3284" tvg-name="Rozana Spokesman 24x7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rozana_Spokesman.png" group-title="News", Rozana Spokesman 24x7
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3284
 https://jt.drmlive.net/jiotvplus/3284.mpd
 
-#EXTINF:-1 tvg-id="3286" tvg-name="ZenLIFE by Stingray" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zenlife-zen001-seoul.png" group-title="Music", ZenLIFE by Stingray
-https://jt.drmlive.net/jiotvplus/3286.m3u8
+#EXTINF:-1 tvg-id="3288" tvg-name="Movie Music by Stingray" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/cmusic-cme004-dhaka.png" group-title="Music", Movie Music by Stingray
+https://jt.drmlive.net/jiotvplus/3288.m3u8
 
 #EXTINF:-1 tvg-id="3294" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/anandtv.png" group-title="Devotional", Anand TV
 https://jt.drmlive.net/jiotvplus/3294.m3u8
@@ -6979,9 +6934,6 @@ https://jt.drmlive.net/jiotvplus/3313.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3314
 https://jt.drmlive.net/jiotvplus/3314.mpd
 
-#EXTINF:-1 tvg-id="3323" tvg-name="Stingray The Spa" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-122ads-montreal.png" group-title="Music", Stingray The Spa
-https://jt.drmlive.net/jiotvplus/3323.m3u8
-
 #EXTINF:-1 tvg-id="3334" tvg-name="Sanatan Vedic TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sanatan_Vedic_TV.png" group-title="Devotional", Sanatan Vedic TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3334
@@ -6989,12 +6941,6 @@ https://jt.drmlive.net/jiotvplus/3334.mpd
 
 #EXTINF:-1 tvg-id="3338" tvg-name="NH BollyGold" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blygld.png" group-title="Movies", NH BollyGold
 https://jt.drmlive.net/jiotvplus/3338.m3u8
-
-#EXTINF:-1 tvg-id="3343" tvg-name="NH BollyRaga" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blyrag.png" group-title="Music", NH BollyRaga
-https://jt.drmlive.net/jiotvplus/3343.m3u8
-
-#EXTINF:-1 tvg-id="3345" tvg-name="Superfine Films" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_supjio.png" group-title="Movies", Superfine Films
-https://jt.drmlive.net/jiotvplus/3345.m3u8
 
 #EXTINF:-1 tvg-id="3346" tvg-name="Yahoo Finance" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png" group-title="Business News", Yahoo Finance
 https://jt.drmlive.net/jiotvplus/3346.m3u8
@@ -7019,18 +6965,10 @@ https://jt.drmlive.net/jiotvplus/3368.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3369
 https://jt.drmlive.net/jiotvplus/3369.mpd
 
-#EXTINF:-1 tvg-id="3370" tvg-name="Gospel TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/gospeltv.png" group-title="Devotional", Gospel TV
-https://jt.drmlive.net/jiotvplus/3370.m3u8
-
 #EXTINF:-1 tvg-id="3372" tvg-name="Sony LIV Sports 1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyLIV_Sports_1.png" group-title="Sports", Sony LIV Sports 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3372
 https://jt.drmlive.net/jiotvplus/3372.mpd
-
-#EXTINF:-1 tvg-id="3381" tvg-name="Brio TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Brio_TV.png" group-title="Entertainment", Brio TV
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3381
-https://jt.drmlive.net/jiotvplus/3381.mpd
 
 #EXTINF:-1 tvg-id="3382" tvg-name="EPIC TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/EPIC_TV.png" group-title="Entertainment", EPIC TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7058,11 +6996,8 @@ https://jt.drmlive.net/jiotvplus/3389.m3u8
 #EXTINF:-1 tvg-id="3392" tvg-name="INTRAVEL" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" group-title="Infotainment", INTRAVEL
 https://jt.drmlive.net/jiotvplus/3392.m3u8
 
-#EXTINF:-1 tvg-id="3394" tvg-name="Suriya TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png" group-title="Entertainment", Suriya TV
-https://jt.drmlive.net/jiotvplus/3394.m3u8
-
-#EXTINF:-1 tvg-id="3396" tvg-name="Ultimate TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png" group-title="Music", Ultimate TV
-https://jt.drmlive.net/jiotvplus/3396.m3u8
+#EXTINF:-1 tvg-id="3393" tvg-name="NTC TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png" group-title="Entertainment", NTC TV
+https://jt.drmlive.net/jiotvplus/3393.m3u8
 
 #EXTINF:-1 tvg-id="3402" tvg-name="DocuBay" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DocuBay.png" group-title="Infotainment", DocuBay
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7073,21 +7008,6 @@ https://jt.drmlive.net/jiotvplus/3402.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3418
 https://jt.drmlive.net/jiotvplus/3418.mpd
-
-#EXTINF:-1 tvg-id="3420" tvg-name="SONY YAY Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYKan.png" group-title="Kids", SONY YAY Kannada
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3420
-https://jt.drmlive.net/jiotvplus/3420.mpd
-
-#EXTINF:-1 tvg-id="3423" tvg-name="SONY YAY Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYMal.png" group-title="Kids", SONY YAY Malayalam
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3423
-https://jt.drmlive.net/jiotvplus/3423.mpd
-
-#EXTINF:-1 tvg-id="3424" tvg-name="SONY YAY Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYBen.png" group-title="Kids", SONY YAY Bengali
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3424
-https://jt.drmlive.net/jiotvplus/3424.mpd
 
 #EXTINF:-1 tvg-id="3425" tvg-name="Discovery Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryMal1.png" group-title="Infotainment", Discovery Malayalam
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7219,9 +7139,6 @@ https://jt.drmlive.net/jiotvplus/3458.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3464
 https://jt.drmlive.net/jiotvplus/3464.mpd
 
-#EXTINF:-1 tvg-id="3467" tvg-name="Green Gold TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/greengold.png" group-title="Kids", Green Gold TV
-https://jt.drmlive.net/jiotvplus/3467.m3u8
-
 #EXTINF:-1 tvg-id="3470" tvg-name="GTC Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GTCPunjabi.png" group-title="Entertainment", GTC Punjabi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3470
@@ -7338,6 +7255,9 @@ https://jt.drmlive.net/jiotvplus/3519.mpd
 #EXTINF:-1 tvg-id="3524" tvg-name="Journy" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/amg02159c11.png" group-title="Lifestyle", Journy
 https://jt.drmlive.net/jiotvplus/3524.m3u8
 
+#EXTINF:-1 tvg-id="3533" tvg-name="Dice Media" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/dicmed.png" group-title="Entertainment", Dice Media
+https://jt.drmlive.net/jiotvplus/3533.m3u8
+
 #EXTINF:-1 tvg-id="3535" tvg-name="Mr. Bean" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MrBean.png" group-title="Entertainment", Mr. Bean
 https://jt.drmlive.net/jiotvplus/3535.m3u8
 
@@ -7351,24 +7271,21 @@ https://jt.drmlive.net/jiotvplus/3537.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3538
 https://jt.drmlive.net/jiotvplus/3538.mpd
 
-#EXTINF:-1 tvg-id="3542" tvg-name="TV5 Chefs" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tv5ch.png" group-title="Lifestyle", TV5 Chefs
-https://jt.drmlive.net/jiotvplus/3542.m3u8
-
-#EXTINF:-1 tvg-id="3543" tvg-name="Eros Universe Bollywood Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blywcm.png" group-title="Movies", Eros Universe Bollywood Cinema
-https://jt.drmlive.net/jiotvplus/3543.m3u8
+#EXTINF:-1 tvg-id="3544" tvg-name="Eros Universe Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ersent.png" group-title="Movies", Eros Universe Entertainment
+https://jt.drmlive.net/jiotvplus/3544.m3u8
 
 #EXTINF:-1 tvg-id="3548" tvg-name="NKR TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" group-title="Entertainment", NKR TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3548
 https://jt.drmlive.net/jiotvplus/3548.mpd
 
+#EXTINF:-1 tvg-id="3550" tvg-name="Nijam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png" group-title="Devotional", Nijam TV
+https://jt.drmlive.net/jiotvplus/3550.m3u8
+
 #EXTINF:-1 tvg-id="3553" tvg-name="Padel Time TV " tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PadeltimeTV.png" group-title="Sports", Padel Time TV 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3553
 https://jt.drmlive.net/jiotvplus/3553.mpd
-
-#EXTINF:-1 tvg-id="3554" tvg-name="Vedant Ras" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/vedantras.png" group-title="Devotional", Vedant Ras
-https://jt.drmlive.net/jiotvplus/3554.m3u8
 
 #EXTINF:-1 tvg-id="3555" tvg-name="Knock TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KnockTV.png" group-title="Entertainment", Knock TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7485,6 +7402,9 @@ https://jt.drmlive.net/jiotvplus/3606.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3610
 https://jt.drmlive.net/jiotvplus/3610.mpd
 
+#EXTINF:-1 tvg-id="3611" tvg-name="Hello Meghalaya" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/hellomeghalayatv.png" group-title="Entertainment", Hello Meghalaya
+https://jt.drmlive.net/jiotvplus/3611.m3u8
+
 #EXTINF:-1 tvg-id="3617" tvg-name="Jallosh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jallosh.png" group-title="Movies", Jallosh
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3617
@@ -7515,15 +7435,6 @@ https://jt.drmlive.net/jiotvplus/3623.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3625
 https://jt.drmlive.net/jiotvplus/3625.mpd
 
-#EXTINF:-1 tvg-id="3626" tvg-name="Globetrotter" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globetrotter.png" group-title="Lifestyle", Globetrotter
-https://jt.drmlive.net/jiotvplus/3626.m3u8
-
-#EXTINF:-1 tvg-id="3627" tvg-name="Wild Stuff" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/WildStuff.png" group-title="Infotainment", Wild Stuff
-https://jt.drmlive.net/jiotvplus/3627.m3u8
-
-#EXTINF:-1 tvg-id="3628" tvg-name="Samurai vs Ninja" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SamuraiVsNinja.png" group-title="Movies", Samurai vs Ninja
-https://jt.drmlive.net/jiotvplus/3628.m3u8
-
 #EXTINF:-1 tvg-id="3629" tvg-name="Venus Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VenusMovies2.png" group-title="Movies", Venus Movies
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3629
@@ -7534,8 +7445,11 @@ https://jt.drmlive.net/jiotvplus/3629.mpd
 #KODIPROP:inputstream.adaptive.license_key=https://jt.drmlive.net/jiotvplus/jtck?id=3630
 https://jt.drmlive.net/jiotvplus/3630.mpd
 
-#EXTINF:-1 tvg-id="3635" tvg-name="Tarang Utsav" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tarangplus.png" group-title="Entertainment", Tarang Utsav
-https://jt.drmlive.net/jiotvplus/3635.m3u8
+#EXTINF:-1 tvg-id="3631" tvg-name="The Bonus" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thebonus.png" group-title="News", The Bonus
+https://jt.drmlive.net/jiotvplus/3631.m3u8
+
+#EXTINF:-1 tvg-id="3639" tvg-name="CNBCAwaaz WOCom NW18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz_WOCom_NW18.png" group-title="Business News", CNBCAwaaz WOCom NW18
+https://jt.drmlive.net/jiotvplus/3639.m3u8
 
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
